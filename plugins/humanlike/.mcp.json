@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hiring": {
+      "type": "http",
+      "url": "${HUMANLIKE_HIRING_MCP_URL:-https://api.humanlike.co/mcp/hiring}"
+    }
+  }
+}

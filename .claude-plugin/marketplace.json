@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "humanlike",
+  "owner": { "name": "Humanlike", "email": "support@humanlike.co", "url": "https://humanlike.co" },
+  "metadata": {
+    "description": "Humanlike's plugins for Claude Code: hiring pipeline, jobs and candidates from your Humanlike workspace.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "humanlike",
+      "source": "./plugins/humanlike",
+      "description": "Run your Humanlike hiring from Claude Code: pipeline status, job posts, candidate reviews and briefs.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["hiring", "recruiting", "ats", "hr", "candidates", "jobs"],
+      "homepage": "https://humanlike.co/docs/mcp/hiring"
+    }
+  ]
+}

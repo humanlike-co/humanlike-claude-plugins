@@ -1,0 +1,14 @@
+{
+  "name": "humanlike",
+  "displayName": "Humanlike",
+  "version": "0.1.0",
+  "description": "Run your Humanlike hiring from Claude Code: pipeline status, job posts, candidate reviews and briefs, over the Humanlike Hiring MCP server with your own Humanlike sign-in.",
+  "author": { "name": "Humanlike", "email": "support@humanlike.co", "url": "https://humanlike.co" },
+  "homepage": "https://humanlike.co/docs/mcp/hiring",
+  "documentationUrl": "https://humanlike.co/docs/mcp/hiring",
+  "supportUrl": "https://humanlike.co/contact",
+  "privacyPolicyUrl": "https://humanlike.co/privacy",
+  "termsOfServiceUrl": "https://humanlike.co/terms",
+  "license": "MIT",
+  "keywords": ["hiring", "recruiting", "ats", "hr", "candidates", "jobs"]
+}
