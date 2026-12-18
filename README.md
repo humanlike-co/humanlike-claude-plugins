@@ -8,7 +8,7 @@ data of its own.
 ## Install in Claude Code
 
 ```
-/plugin marketplace add mmkontis/humanlike-claude-plugins
+/plugin marketplace add humanlike-co/humanlike-claude-plugins
 /plugin install humanlike@humanlike
 ```
 
