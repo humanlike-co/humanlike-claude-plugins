@@ -7,7 +7,7 @@ account (OAuth). Nothing is stored in the plugin.
 ## Install
 
 ```
-/plugin marketplace add mmkontis/humanlike-claude-plugins
+/plugin marketplace add humanlike-co/humanlike-claude-plugins
 /plugin install humanlike@humanlike
 ```
 
